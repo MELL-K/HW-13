@@ -10,7 +10,7 @@ public class Main {
         for (int i = 0; i < firstName.length; i++) {
             System.out.println("Имя - " + firstName[i] + " Фамилия - " + lastName[i] + " Книга - " + title[i] + " Год издания - " + yearOfPublication[i]);
         }
-       Author nikolai = new Author("Nikolai", "Nosov");
+        Author nikolai = new Author("Nikolai", "Nosov");
         Book nosov = new Book("Мишкина каша", "Nikolai Nosov", 1938);
         System.out.println("Nikolai.имя = " + nikolai.getFirstName());
         System.out.println("Nikolai.фамилия = " + nikolai.getLastName());
