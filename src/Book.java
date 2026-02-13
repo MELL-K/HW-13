@@ -1,21 +1,26 @@
 public class Book {
-    private String name;
-    private int age;
+    private String title;
+    private Author author;
+    private int yearOfPublication;
 
-    public Book(String name, int age) {
-        this.name = name;
-        this.age = age;
+    public Book(String name, String author, int yearOfPublication) {
+        this.title = title;
+        this.yearOfPublication = yearOfPublication;
     }
 
-    public String getName() {
-        return this.name;
+    public String getTitle() {
+        return this.title;
     }
 
-    public int getAge() {
-        return this.age;
+    public Author getAuthor() {
+        return this.author;
     }
 
-    public void setAge(int age) {
-        this.age = age;
+    public int getYearOfPublication() {
+        return this.yearOfPublication;
+    }
+
+    public void setYearOfPublication(int yearOfPublication) {
+        this.yearOfPublication = yearOfPublication;
     }
 }

@@ -1,23 +1,20 @@
 public class Main {
 
     public static void main(String[] args) {
-        String nameJohn = "John";
-        int ageJohn = 13;
 
-        String nameSarah = "Sarah";
-        int ageSarah = 30;
+        String[] firstName = {"Nikolai", "Agnia"};
+        String[] lastName = {"Nosov", "Barto"};
+        String[] title = {"Мишкина каша", "Мишка-воришка"};
+        int[] yearOfPublication = {1938, 1925};
 
-        String[] names = {"John", "Sarah"};
-        int[] ages = {13, 30};
-
-        for (int i = 0; i < names.length; i++) {
-            System.out.println("Имя - " + " Возраст - " + ages[i]);
+        for (int i = 0; i < firstName.length; i++) {
+            System.out.println("Имя - " + firstName[i] + " Фамилия - " + lastName[i] + " Книга - " + title[i] + " Год издания - " + yearOfPublication[i]);
         }
-        Book sarah = new Book("Sarah", 30);
-        System.out.println("sarah.name = " + sarah.getName());
-        System.out.println("sarah.age = " + sarah.getAge());
-        sarah .setAge(31);
-        System.out.println("sarah.getAge() = " + sarah.getAge());
-        Book john = new Book("John", 13);
+        Author nikolai = new Author("Nikolai", "Nosov");
+        Book nosov = new Book("Мишкина каша", "Nikolai Nosov", 1938);
+        System.out.println("Nikolai.имя = " + nikolai.getFirstName());
+        System.out.println("Nikolai.фамилия = " + nikolai.getLastName());
+        nosov.setYearOfPublication(1950);
+        System.out.println("nosov.getYearOfPublication() = " + nosov.getYearOfPublication());
     }
 }
