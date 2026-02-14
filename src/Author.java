@@ -7,7 +7,7 @@ public class Author {
         this.lastName = lastName;
     }
 
-    public  String getFirstName() {
+    public String getFirstName() {
         return this.firstName;
     }
 
