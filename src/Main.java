@@ -1,23 +1,17 @@
 public class Main {
 
     public static void main(String[] args) {
-        String nameJohn = "John";
-        int ageJohn = 13;
+        Author nikolai = new Author("Николай", "Носов");
+        Author agnia = new Author("Агния", "Барто");
 
-        String nameSarah = "Sarah";
-        int ageSarah = 30;
+        Book kasha = new Book("Мишкина каша", nikolai, 1938);
+        Book mishka = new Book("Мишка-воришка", agnia, 1925);
 
-        String[] names = {"John", "Sarah"};
-        int[] ages = {13, 30};
+        System.out.println(kasha.getTitle() + " " + kasha.getAuthor().getFirstName() + " " + kasha.getAuthor().getLastName() + " " + kasha.getYearOfPublication());
+        System.out.println(mishka.getTitle() + " " + mishka.getAuthor().getFirstName() + " " + mishka.getAuthor().getLastName() + " " + mishka.getYearOfPublication());
 
-        for (int i = 0; i < names.length; i++) {
-            System.out.println("Имя - " + " Возраст - " + ages[i]);
-        }
-        Book sarah = new Book("Sarah", 30);
-        System.out.println("sarah.name = " + sarah.getName());
-        System.out.println("sarah.age = " + sarah.getAge());
-        sarah .setAge(31);
-        System.out.println("sarah.getAge() = " + sarah.getAge());
-        Book john = new Book("John", 13);
+        kasha.setYearOfPublication(1950);
+
+        System.out.println(kasha.getTitle() + " " + kasha.getAuthor().getFirstName() + " " + kasha.getAuthor().getLastName() + " " + kasha.getYearOfPublication());
     }
 }
